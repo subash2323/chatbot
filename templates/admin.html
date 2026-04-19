@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <style>
+        body {
+            display: block;
+            background: #111;
+            color: white;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .box {
+            background: #222;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 10px;
+            background: #4fc3f7;
+            border: none;
+            cursor: pointer;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+<h2>🛠 Admin Dashboard</h2>
+
+<div class="box">
+    <h3>Add Answer</h3>
+    <input id="question" placeholder="Question">
+    <input id="answer" placeholder="Answer">
+    <button onclick="add()">Add</button>
+</div>
+
+<div class="box">
+    <h3>Chat History</h3>
+    <button onclick="loadChats()">Load Chats</button>
+    <button onclick="clearChats()">Clear Chats</button>
+    <div id="chat"></div>
+</div>
+
+</div>
+
+<script>
+function add() {
+    let q = document.getElementById("question").value;
+    let a = document.getElementById("answer").value;
+
+    fetch("/add", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({question: q, answer: a})
+    })
+    .then(() => alert("Added"));
+}
+
+function loadChats() {
+    fetch("/get_chats")
+    .then(res => res.json())
+    .then(data => {
+        let div = document.getElementById("chat");
+        div.innerHTML = "";
+
+        data.forEach(item => {
+            div.innerHTML += `<p><b>${item.user}</b>: ${item.bot}</p>`;
+        });
+    });
+}
+
+function clearChats() {
+    fetch("/clear_user_chat", {method:"POST"})
+    .then(() => {
+        document.getElementById("chat").innerHTML = "";
+    });
+}
+</script>
+
+</body>
+</html>

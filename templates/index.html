@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="header">
+        🎓 College Chatbot
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="input-area">
+        <input id="msg" placeholder="Ask something...">
+        <button onclick="send()">➤</button>
+        <button onclick="clearChat()">🗑</button>
+    </div>
+
+</div>
+
+<script>
+function send() {
+    let msg = document.getElementById("msg").value;
+
+    fetch("/chat", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({message: msg})
+    })
+    .then(res => res.json())
+    .then(data => {
+
+        let box = document.getElementById("chat-box");
+
+        box.innerHTML += `<div class="message user">${msg}</div>`;
+        box.innerHTML += `<div class="message bot">${data.reply}</div>`;
+
+        box.scrollTop = box.scrollHeight;
+    });
+
+    document.getElementById("msg").value = "";
+}
+
+function clearChat() {
+    fetch("/clear_user_chat", {method: "POST"})
+    .then(() => {
+        document.getElementById("chat-box").innerHTML = "";
+    });
+}
+</script>
+
+</body>
+</html>

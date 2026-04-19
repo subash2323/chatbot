@@ -1,0 +1,415 @@
+[
+    {
+        "questions": [
+            "hi",
+            "hello",
+            "hey"
+        ],
+        "answer": "Hello! Welcome to Jayaraj Annapackiam CSI College of Engineering chatbot."
+    },
+    {
+        "questions": [
+            "college name",
+            "what is your college name"
+        ],
+        "answer": "Jayaraj Annapackiam CSI College of Engineering, Nazareth, Tamil Nadu."
+    },
+    {
+        "questions": [
+            "where is college located",
+            "college location"
+        ],
+        "answer": "The college is located in Nazareth, Thoothukudi district, Tamil Nadu."
+    },
+    {
+        "questions": [
+            "courses offered",
+            "what courses available"
+        ],
+        "answer": "We offer CSE, IT, ECE, AIDS, Mechanical Engineering, ME CSE and MBA."
+    },
+    {
+        "questions": [
+            "cse available",
+            "computer science course"
+        ],
+        "answer": "Yes, B.E Computer Science and Engineering is available with 60 seats."
+    },
+    {
+        "questions": [
+            "ece seats",
+            "electronics seats"
+        ],
+        "answer": "ECE department has 60 seats."
+    },
+    {
+        "questions": [
+            "it course details",
+            "information technology"
+        ],
+        "answer": "B.Tech Information Technology is offered in our college."
+    },
+    {
+        "questions": [
+            "aids course",
+            "ai ds course"
+        ],
+        "answer": "Artificial Intelligence and Data Science is available."
+    },
+    {
+        "questions": [
+            "mechanical course",
+            "mech department"
+        ],
+        "answer": "Mechanical Engineering is one of the core departments."
+    },
+    {
+        "questions": [
+            "mba available",
+            "management course"
+        ],
+        "answer": "Yes, MBA course is available."
+    },
+    {
+        "questions": [
+            "principal name",
+            "who is principal"
+        ],
+        "answer": "Dr. S. Jeyakumar is the Principal."
+    },
+    {
+        "questions": [
+            "principal email",
+            "principal mail id"
+        ],
+        "answer": "principal@jacsicoe.in"
+    },
+    {
+        "questions": [
+            "cse hod name",
+            "head of cse"
+        ],
+        "answer": "Dr. G. Jemilda is the Head of CSE department."
+    },
+    {
+        "questions": [
+            "jemilda details",
+            "hod specialization"
+        ],
+        "answer": "Dr. G. Jemilda specializes in Image Processing."
+    },
+    {
+        "questions": [
+            "prema staff",
+            "c prema"
+        ],
+        "answer": "Dr. C. Prema is a Professor specialized in Image Processing."
+    },
+    {
+        "questions": [
+            "emily esther rani",
+            "ml staff"
+        ],
+        "answer": "Mrs. Emily Esther Rani is Assistant Professor specialized in Machine Learning."
+    },
+    {
+        "questions": [
+            "regina elizabeth",
+            "network security staff"
+        ],
+        "answer": "Mrs. Regina Elizabeth specializes in Network Security."
+    },
+    {
+        "questions": [
+            "sathyaraj staff",
+            "software engineering staff"
+        ],
+        "answer": "Mr. R.S. Sathyaraj specializes in Software Engineering."
+    },
+    {
+        "questions": [
+            "bamila rachel",
+            "mobile computing staff"
+        ],
+        "answer": "Mrs. Bamila Rachel specializes in Mobile Computing."
+    },
+    {
+        "questions": [
+            "princess bala",
+            "image processing staff"
+        ],
+        "answer": "Mrs. Princess Bala specializes in Image Processing."
+    },
+    {
+        "questions": [
+            "suganya staff",
+            "web application staff"
+        ],
+        "answer": "Mrs. Suganya specializes in Web Applications."
+    },
+    {
+        "questions": [
+            "sheela staff",
+            "image processing sheela"
+        ],
+        "answer": "Mrs. Y. Sheela specializes in Image Processing."
+    },
+    {
+        "questions": [
+            "sharon jenice",
+            "networking staff"
+        ],
+        "answer": "Mrs. Sharon Jenice specializes in Networking."
+    },
+    {
+        "questions": [
+            "suncia ashrine",
+            "networking faculty"
+        ],
+        "answer": "Mrs. Suncia Ashrine specializes in Networking."
+    },
+    {
+        "questions": [
+            "arockia nisha",
+            "machine learning staff"
+        ],
+        "answer": "Ms. Arockia Nisha specializes in Machine Learning."
+    },
+    {
+        "questions": [
+            "system admin",
+            "technical staff"
+        ],
+        "answer": "Mr. J. Jebastine Daniel is the System Administrator."
+    },
+    {
+        "questions": [
+            "lab instructor",
+            "technical lab staff"
+        ],
+        "answer": "Lab instructors include Mrs. Joybell Gladys, Mr. Ephraim, and Ms. Shiny Rency."
+    },
+    {
+        "questions": [
+            "fees structure",
+            "college fees"
+        ],
+        "answer": "Fees vary by course. Please contact the office for detailed fee structure."
+    },
+    {
+        "questions": [
+            "hostel details",
+            "hostel fees"
+        ],
+        "answer": "Hostel facilities are available with affordable fees and good amenities."
+    },
+    {
+        "questions": [
+            "bus facility",
+            "transport"
+        ],
+        "answer": "Bus facilities are available covering nearby areas."
+    },
+    {
+        "questions": [
+            "placement details",
+            "placement"
+        ],
+        "answer": "The college provides placement support with training programs."
+    },
+    {
+        "questions": [
+            "sports available",
+            "sports facilities"
+        ],
+        "answer": "Various sports activities and grounds are available."
+    },
+    {
+        "questions": [
+            "admission process",
+            "how to apply"
+        ],
+        "answer": "Admissions are based on eligibility and counseling process."
+    },
+    {
+        "questions": [
+            "documents required",
+            "admission documents"
+        ],
+        "answer": "10th, 12th mark sheets, transfer certificate and ID proof are required."
+    },
+    {
+        "questions": [
+            "eligibility criteria",
+            "who can apply"
+        ],
+        "answer": "Students must have completed 12th with required marks."
+    },
+    {
+        "questions": [
+            "college website",
+            "official website"
+        ],
+        "answer": "https://www.jacsicoe.in"
+    },
+    {
+        "questions": [
+            "contact number",
+            "college phone"
+        ],
+        "answer": "You can contact the college office for details."
+    },
+    {
+        "questions": [
+            "email id",
+            "college mail"
+        ],
+        "answer": "principal@jacsicoe.in"
+    },
+    {
+        "questions": [
+            "library details",
+            "library"
+        ],
+        "answer": "The college has a well-equipped library with books and digital resources."
+    },
+    {
+        "questions": [
+            "lab facilities",
+            "labs"
+        ],
+        "answer": "Modern labs are available for all departments."
+    },
+    {
+        "questions": [
+            "wifi available",
+            "internet facility"
+        ],
+        "answer": "Yes, WiFi facility is available inside campus."
+    },
+    {
+        "questions": [
+            "canteen",
+            "food facility"
+        ],
+        "answer": "Canteen facility is available with hygienic food."
+    },
+    {
+        "questions": [
+            "cultural activities",
+            "events"
+        ],
+        "answer": "College conducts cultural and technical events regularly."
+    },
+    {
+        "questions": [
+            "attendance rules",
+            "attendance"
+        ],
+        "answer": "Students must maintain minimum attendance as per university rules."
+    },
+    {
+        "questions": [
+            "exam details",
+            "exams"
+        ],
+        "answer": "Exams are conducted as per Anna University schedule."
+    },
+    {
+        "questions": [
+            "semester system",
+            "sem system"
+        ],
+        "answer": "The college follows semester-based system."
+    },
+    {
+        "questions": [
+            "internship",
+            "internship support"
+        ],
+        "answer": "Internship opportunities are provided."
+    },
+    {
+        "questions": [
+            "projects",
+            "final year project"
+        ],
+        "answer": "Students must complete a final year project."
+    },
+    {
+        "questions": [
+            "ragging policy",
+            "anti ragging"
+        ],
+        "answer": "Strict anti-ragging rules are followed."
+    },
+    {
+        "questions": [
+            "discipline rules",
+            "rules"
+        ],
+        "answer": "Students must follow discipline and code of conduct."
+    },
+    {
+        "questions": [
+            "uniform",
+            "dress code"
+        ],
+        "answer": "Students must follow college dress code."
+    },
+    {
+        "questions": [
+            "holiday list",
+            "holidays"
+        ],
+        "answer": "Holiday list is provided at the start of academic year."
+    },
+    {
+        "questions": [
+            "working hours",
+            "college timing"
+        ],
+        "answer": "College operates during standard working hours."
+    },
+    {
+        "questions": [
+            "transport routes",
+            "bus routes"
+        ],
+        "answer": "Multiple bus routes are available."
+    },
+    {
+        "questions": [
+            "scholarship",
+            "financial aid"
+        ],
+        "answer": "Scholarships are available based on eligibility."
+    },
+    {
+        "questions": [
+            "placement companies",
+            "companies"
+        ],
+        "answer": "Various companies visit campus for placements."
+    },
+    {
+        "questions": [
+            "training",
+            "placement training"
+        ],
+        "answer": "Training programs are conducted for placements."
+    },
+    {
+        "questions": [
+            "career guidance",
+            "guidance"
+        ],
+        "answer": "Career guidance is provided by faculty."
+    },
+    {
+        "questions": [
+            "website"
+        ],
+        "answer": "www.jacsicoe.in"
+    }
+]

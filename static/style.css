@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url("/static/img.jpg") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass container */
+.chat-container {
+    width: 400px;
+    height: 600px;
+    backdrop-filter: blur(1px);
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Header */
+.header {
+    padding: 15px;
+    background: rgba(255,255,255,0.1);
+    text-align: center;
+    font-size: 18px;
+    color: white;
+}
+
+/* Chat area */
+.chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    color: white;
+}
+
+/* Messages */
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.user {
+    background: #4fc3f7;
+    align-self: flex-end;
+}
+
+.bot {
+    background: #555;
+    align-self: flex-start;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+.input-area button {
+    margin-left: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #4fc3f7;
+    cursor: pointer;
+    color: white;
+}
